@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APT research review</title><meta name="description" content="A searchable review of research on advanced persistent threats.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>APT research review</h1><p>Research on advanced persistent threats: detection, investigation, attribution and more. <span id="stamp"></span></p>
+<nav aria-label="Views" id="views"></nav></header>
+<main>
+<form id="f" role="search" onsubmit="return false">
+<label class="s">Search<input id="s" type="search" placeholder="Title, idea, author, venue or dataset" autocomplete="off"></label>
+<label>Task<select id="k"></select></label><label>Type<select id="r"></select></label><label>Technique<select id="m"></select></label>
+<label>From year<select id="y"></select></label>
+<label>Sort<select id="o"><option value="new">Newest</option><option value="cite">Most cited</option><option value="core">Most cited by papers here</option></select></label>
+<label class="c"><input id="b" type="checkbox">Key papers only</label>
+</form>
+<p id="count" role="status"></p><ol id="list"></ol><button id="more" hidden>Show more</button>
+<section id="about"><h2>How this list is made</h2>
+<p>Records come from arXiv, OpenAlex and Crossref. Rules on titles and abstracts decide what is included, so some papers may not belong and some may be missing. A <b>key paper</b> appeared in a leading venue, is highly cited for its age, or is cited by at least 15 papers here.</p>
+<p>The line under each title says what the authors claim is new. Lines in quotation marks are taken from the abstract. Claims have not been checked against earlier work.</p></section>
+</main><script src="app.js"></script></body></html>
