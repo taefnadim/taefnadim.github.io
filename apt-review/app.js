@@ -1,7 +1,7 @@
 (async()=>{
 const $=i=>document.getElementById(i),E=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 let D;try{const r=await fetch('papers.json');if(!r.ok)throw 0;D=await r.json()}catch{$('count').textContent='The paper list could not be loaded. Please reload the page.';return}
-const P=D.papers,P0=P.slice(),V=[['new','New ideas'],['','All papers'],['agentic','Agentic'],['power grid / ICS','Power grid / ICS'],['cloud','Cloud'],['core','Core']];
+const P=D.papers,P0=P.slice(),V=[['new','New ideas'],['','All papers'],['agentic','Agentic'],['power grid / ICS','Power grid / ICS'],['cloud','Cloud'],['quantum networks','Quantum networks'],['core','Core']];
 P.forEach(p=>p.x=[p.t,p.n,p.a,p.v,p.d.join(' '),p.k.join(' '),p.m.join(' ')].join(' ').toLowerCase());
 $('stamp').textContent='Updated '+new Date(D.updated+'T12:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})+'.';
 const fill=(i,k)=>{const n={};P.forEach(p=>[].concat(p[k]).forEach(v=>n[v]=(n[v]||0)+1));$(i).append(new Option('Any',''),...Object.keys(n).filter(v=>v!='other').sort((a,b)=>n[b]-n[a]).map(v=>new Option(v,v)))};
